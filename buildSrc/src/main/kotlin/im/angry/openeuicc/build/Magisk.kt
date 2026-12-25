@@ -42,6 +42,7 @@ class MagiskModulePlugin : Plugin<Project> {
                 dependsOn(assembleName)
                 configuration.set(moduleConfiguration)
                 artifacts = project.provider { variant.artifacts }
+                apkDir.set(variant.artifacts.get(SingleArtifact.APK))
                 with(project.layout) {
                     outputDir.set(buildDirectory.dir("magisk/${variant.name}"))
                     magiskDir.set(projectDirectory.dir("magisk"))
@@ -73,6 +74,10 @@ private abstract class MagiskModuleDirTask : DefaultTask() {
     @get:Input
     abstract val configuration: MapProperty<String, String>
 
+    // Without this input, an APK that only changed its signing key would not be packaged again
+    @get:InputDirectory
+    abstract val apkDir: DirectoryProperty
+
     @get:InputFile
     abstract val whitelistFile: RegularFileProperty
 
@@ -98,7 +103,7 @@ private abstract class MagiskModuleDirTask : DefaultTask() {
         }
         fs.copy {
             val loader = artifacts.map { it.getBuiltArtifactsLoader() }.get()
-            val folder = artifacts.flatMap { it.get(SingleArtifact.APK) }.get()
+            val folder = apkDir.get()
             val artifacts = checkNotNull(loader.load(folder)) { "Cannot load artifacts from $folder" }
             from(artifacts.elements.first().outputFile) { rename { appPath.name } }
             into(appPath.parentFile)

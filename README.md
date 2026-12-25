@@ -18,15 +18,18 @@ This is a **modified version of [OpenEUICC](https://github.com/estkme-group/open
 
 - Android 12 or later
 - Root with Magisk, KernelSU or APatch. The app has to be a system app to reach the eSIM chip.
+- KernelSU 3.0+ and APatch 11219+ only: an enabled metamodule, such as [meta-overlayfs](https://github.com/KernelSU-Modules-Repo/meta-overlayfs). Magisk does not need one.
 - An eSIM chip that follows the SGP.22 standard, built in or removable
 
 Without root, try [EasyEUICC](https://easyeuicc.org), which works with removable cards that allow it.
 
-So far this version has only been tested on one phone, with Android 16, a KernelSU-based root and a removable eSIM card.
+So far this version has only been tested on one phone, with Android 16, a KernelSU-based root and a removable eSIM card. It has not been tried on a real phone with Magisk yet.
 
 ## Install
 
-See [docs/INSTALL.md](docs/INSTALL.md).
+**Easy:** download the ZIP from [Releases](https://github.com/Dehuyz1/dehuyz-esim/releases/latest), install it as a module in the app of your root manager (not in recovery), and reboot. The [installation guide](docs/INSTALL.md) has the details and how to check the download.
+
+**Advanced:** build the module yourself, as described below, and install it the same way.
 
 ## Build
 
@@ -40,9 +43,11 @@ cd dehuyz-esim
 
 The module ends up in `app/build/magisk/magisk-debug.zip`.
 
-Run the tests with `./gradlew :app-common:testDebugUnitTest :app:testDebugUnitTest`.
+Run the tests with `./gradlew :app-common:testDebugUnitTest :app:testDebugUnitTest`, and the installer test with `bash app/src/test/magisk_install_test.sh`.
 
-For a release build, create `keystore.properties` in the root folder (never commit it):
+Your build is signed with your own key, so Android does not accept it as an update of the ZIP from Releases, or the other way round. Uninstall the one before you install the other.
+
+The ZIP in Releases is made with `./gradlew :app:assembleReleaseMagiskModule`. For a release build, create `keystore.properties` in the root folder (never commit it):
 
 ```ini
 storeType=JKS

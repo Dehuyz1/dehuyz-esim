@@ -40,11 +40,12 @@ private fun Project.getVersionNameSuffix(name: String): String {
         ?: applicationExt.defaultConfig.versionNameSuffix.orEmpty()
 }
 
+// Commit time, on the same scale as the build time that debug builds use, so either can update the other.
 private val Project.gitVersionCode: Int
     get() =
         try {
             providers
-                .exec { commandLine("git", "rev-list", "--first-parent", "--count", "HEAD") }
+                .exec { commandLine("git", "log", "-1", "--format=%ct") }
                 .standardOutput.asText.get()
                 .trim('\n').toInt()
         } catch (_: Exception) {

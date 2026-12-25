@@ -1,10 +1,13 @@
 import com.android.build.api.dsl.LibraryExtension
+import com.android.build.api.variant.LibraryAndroidComponentsExtension
 import org.gradle.kotlin.dsl.configure
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 plugins {
     id("com.android.library")
 }
+
+val sdkDir = extensions.getByType<LibraryAndroidComponentsExtension>().sdkComponents.sdkDirectory
 
 configure<LibraryExtension> {
     namespace = "net.typeblog.lpac_jni"
@@ -22,7 +25,8 @@ configure<LibraryExtension> {
                 cFlags(
                     "-fmacro-prefix-map=${project.projectDir}=/fake/path/",
                     "-fdebug-prefix-map=${project.projectDir}=/fake/path/",
-                    "-ffile-prefix-map=${project.projectDir}=/fake/path/"
+                    "-ffile-prefix-map=${project.projectDir}=/fake/path/",
+                    "-ffile-prefix-map=${sdkDir.get().asFile.invariantSeparatorsPath}=/sdk"
                 )
             }
         }

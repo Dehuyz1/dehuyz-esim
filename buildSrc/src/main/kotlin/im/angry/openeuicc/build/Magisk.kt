@@ -24,9 +24,7 @@ class MagiskModulePlugin : Plugin<Project> {
         val applicationExt = project.extensions.getByType(ApplicationExtension::class.java)
         val androidComponents = project.extensions.getByType(ApplicationAndroidComponentsExtension::class.java)
         val extension = project.extensions.create("magiskModule", MagiskModuleExtension::class.java)
-        // Magisk Module are generated only for debug builds
-        // Release builds are intended for AOSP integration
-        androidComponents.onVariants(androidComponents.selector().withBuildType("debug")) { variant ->
+        androidComponents.onVariants { variant ->
             val assembleName = "assemble${variant.name.replaceFirstChar { it.uppercase() }}"
             val taskName = "${assembleName}MagiskModule"
             val dirName = "${taskName}Dir"

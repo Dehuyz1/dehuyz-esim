@@ -1,0 +1,4 @@
+# These run on the phone or on Linux, where CRLF line endings break them
+app/magisk/** text eol=lf
+gradlew text eol=lf
+*.sh text eol=lf

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="no_euicc_priv">Tidak ada eSIM di HP ini.\nDi sebagian HP, dual SIM harus dinyalakan dulu lewat menu aplikasi ini.</string>
+    <string name="channel_type_telephony_manager">TelephonyManager (akses sistem)</string>
+
+    <string name="dsds">Dual SIM</string>
+    <string name="dsds_confirm_enable_title">Nyalakan dual SIM?</string>
+    <string name="dsds_confirm_disable_title">Matikan dual SIM?</string>
+    <string name="dsds_confirm_message">Modem akan dimulai ulang, jadi telepon dan data semua SIM terputus sebentar.</string>
+    <string name="dsds_confirm_disable_message">Hanya satu SIM yang tetap bekerja, dan kartu eSIM mungkin tidak bisa diakses sampai dual SIM dinyalakan lagi. Modem akan dimulai ulang, jadi telepon dan data terputus sebentar.</string>
+    <string name="dsds_confirm_enable">Nyalakan</string>
+    <string name="dsds_confirm_disable">Matikan</string>
+    <string name="toast_dsds_switched">Dual SIM diubah. Tunggu sampai modem selesai dimulai ulang.</string>
+
+    <string name="footer_mep">Slot ini mendukung beberapa profil aktif sekaligus (MEP). Nyalakan atau matikan lewat \"Pemetaan slot\".</string>
+
+    <string name="slot_mapping">Pemetaan slot</string>
+    <string name="slot_mapping_logical_slot">Slot logis %d:</string>
+    <string name="slot_mapping_port">Slot %1$d port %2$d</string>
+    <string name="slot_mapping_help">HP ini punya %1$d slot SIM logis dan %2$d slot fisik.%3$s\n\nPilih slot fisik dan/atau \"port\" untuk setiap slot logis. Tidak semua kombinasi didukung perangkat.</string>
+    <string name="slot_mapping_help_mep">\n\nSlot fisik %1$d mendukung beberapa profil aktif (MEP). Untuk memakainya, arahkan %2$d \"port\" virtualnya ke slot logis yang berbeda di atas.\n\nDengan MEP, tiap \"port\" bekerja seperti slot eSIM terpisah di aplikasi ini, tapi daftar profilnya sama.</string>
+    <string name="slot_mapping_help_dsds">\nMode dual SIM didukung tapi sedang mati. Kalau HP punya chip eSIM bawaan, mungkin chip itu belum aktif. Ubah pemetaan di atas atau nyalakan dual SIM untuk mengakses eSIM.</string>
+    <string name="slot_mapping_completed">Pemetaan slot disimpan. Tunggu sampai modem memuat ulang slot.</string>
+    <string name="slot_mapping_failure">Pemetaan ini mungkin tidak valid atau tidak didukung perangkat.</string>
+
+    <string name="lui_title">Unduh eSIM untuk terhubung ke jaringan seluler</string>
+    <string name="lui_desc">HP ini mendukung eSIM. Untuk terhubung ke jaringan seluler, unduh eSIM dari operator atau pasang SIM fisik.</string>
+    <string name="lui_skip">Lewati</string>
+    <string name="lui_download">Unduh eSIM</string>
+
+    <!-- eUICC resolution (user consent) dialogs, shown on behalf of apps using EuiccManager -->
+    <string name="euicc_resolution_unknown_app">Aplikasi tidak dikenal</string>
+    <string name="euicc_resolution_no_privileges_title">Izinkan \"%1$s\" mengunduh eSIM?</string>
+    <string name="euicc_resolution_no_privileges_message">\"%1$s\" ingin mengunduh eSIM ke HP ini dan mengaktifkannya. Profil yang sedang dipakai mungkin dimatikan.\n\nIzinkan hanya kalau kamu percaya aplikasi ini.</string>
+    <string name="euicc_resolution_no_privileges_switch_title">Izinkan \"%1$s\" mengganti eSIM?</string>
+    <string name="euicc_resolution_no_privileges_switch_message">\"%1$s\" ingin mengaktifkan profil lain di eSIM-mu. Profil yang sedang dipakai akan dimatikan.</string>
+    <string name="euicc_resolution_allow">Izinkan</string>
+    <string name="euicc_resolution_deny">Jangan izinkan</string>
+    <string name="euicc_resolution_app_info">Info aplikasi</string>
+    <string name="euicc_resolution_deactivate_sim_title">Matikan jaringan seluler saat ini?</string>
+    <string name="euicc_resolution_deactivate_sim_message">Untuk melanjutkan, \"%1$s\" perlu mematikan profil yang sedang dipakai di SIM ini. Kamu bisa menyalakannya lagi nanti.</string>
+    <string name="euicc_resolution_continue">Lanjutkan</string>
+    <string name="euicc_resolution_cancel">Batal</string>
+    <string name="euicc_resolution_resolvable_errors_title">Perlu konfirmasi tambahan</string>
+    <string name="euicc_resolution_confirmation_code_message">Masukkan kode konfirmasi dari operator untuk mengunduh eSIM yang diminta \"%1$s\".</string>
+    <string name="euicc_resolution_confirmation_code_retry">Kode konfirmasi salah. Coba lagi.</string>
+    <string name="euicc_resolution_confirmation_code_hint">Kode konfirmasi</string>
+    <string name="euicc_resolution_policy_rules_message">eSIM ini punya aturan dari operator, misalnya tidak boleh dimatikan atau dihapus. Lanjutkan hanya kalau kamu setuju.</string>
+
+    <!-- Preference -->
+    <string name="pref_advanced_telephony_manager_removable">Selalu pakai TelephonyManager</string>
+    <string name="pref_advanced_telephony_manager_removable_desc">Biasanya eSIM lepasan hanya dicoba lewat OMAPI, sama seperti mode tanpa akses sistem (EasyEUICC). Di sebagian HP cara itu tidak lancar. Nyalakan untuk memakai TelephonyManager juga untuk eSIM lepasan.</string>
+</resources>

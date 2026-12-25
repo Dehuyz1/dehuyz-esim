@@ -1,0 +1,14 @@
+/.gradle
+/captures
+/build
+
+.kotlin
+
+# Configuration files
+
+/keystore.properties
+/local.properties
+
+# macOS
+
+.DS_Store

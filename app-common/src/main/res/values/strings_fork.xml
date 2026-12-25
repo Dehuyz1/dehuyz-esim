@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profile_iccid_label">ICCID</string>
+    <string name="profile_menu">More options for this eSIM</string>
+    <string name="copy_number">Copy number</string>
+    <string name="copy_iccid">Copy ICCID</string>
+    <string name="toast_number_copied">Number copied</string>
+    <string name="toast_token_copied">Token copied</string>
+    <string name="number_not_recorded">not recorded</string>
+    <string name="shortcut_switch">Switch to %s</string>
+    <string name="profile_delete_name_hint">eSIM name</string>
+
+    <string name="detail_active">Active on this card</string>
+    <string name="detail_enable">Switch to this eSIM</string>
+    <string name="detail_your_data">Your records</string>
+    <string name="detail_your_data_desc">Kept only on this phone, saved as you type.</string>
+    <string name="detail_number">Phone number</string>
+    <string name="detail_order_id">Order ID</string>
+    <string name="detail_notes">Notes</string>
+    <string name="detail_card_data">On the card</string>
+    <string name="detail_reveal">Show</string>
+    <string name="detail_hide">Hide</string>
+    <string name="detail_provider">Provider</string>
+    <string name="detail_original_name">Name from provider</string>
+    <string name="detail_position">Position on card</string>
+    <string name="detail_class">Class</string>
+    <string name="detail_activation">Activation code</string>
+    <string name="detail_activation_desc">Usually works only once. Kept so that you can check it against your order.</string>
+    <string name="detail_activation_code">Activation code (LPA)</string>
+    <string name="detail_activation_code_invalid">Should look like LPA:1$server$code</string>
+    <string name="detail_show_qr">Show QR code</string>
+    <string name="detail_hide_qr">Hide QR code</string>
+    <string name="detail_qr_description">QR code of the activation code</string>
+    <string name="detail_replace">Replace with a new eSIM</string>
+    <string name="detail_delete">Delete eSIM</string>
+    <string name="detail_delete_note">To delete this eSIM, switch to another one first.</string>
+
+    <string name="download_wizard_method_server">Get from my server (API)</string>
+    <string name="server_not_configured_title">Server not set up</string>
+    <string name="server_not_configured_message">Enter your server address and API key in Settings, then try again.</string>
+    <string name="server_open_settings">Open Settings</string>
+    <string name="server_requesting">Waiting for your server to prepare an eSIM. This can take up to 2 minutes.</string>
+    <string name="server_failed">No eSIM from the server: %s</string>
+    <string name="server_error_unauthorized">the API key was refused. Check it in Settings.</string>
+    <string name="server_error_unreachable">the server could not be reached. Check your internet connection and the address.</string>
+    <string name="server_error_timeout">it is still being prepared. Try again in a moment to continue with the same request.</string>
+    <string name="server_error_bad_response">the answer did not contain a valid activation code.</string>
+
+    <string name="pref_server">eSIM server</string>
+    <string name="pref_server_desc">Your own server that hands out activation codes. Used by \"Get from my server\" and by macros.</string>
+    <string name="pref_server_url">Server address</string>
+    <string name="pref_server_url_message">Full HTTPS address of the endpoint, e.g. https://example.com/api/esim</string>
+    <string name="pref_server_url_invalid">The address has to start with https://</string>
+    <string name="pref_server_api_key">API key</string>
+    <string name="pref_server_api_key_set">Saved</string>
+    <string name="pref_server_not_set">Not set</string>
+
+    <string name="pref_automation">Automation</string>
+    <string name="pref_automation_desc">Lets macro apps such as MacroDroid and Tasker work with your eSIMs.</string>
+    <string name="pref_automation_enabled">Allow automation</string>
+    <string name="pref_automation_enabled_desc">While this is off, every request from a macro is refused.</string>
+    <string name="pref_automation_headless_delete">Delete without asking</string>
+    <string name="pref_automation_headless_delete_desc">Macros can delete eSIMs without your confirmation.</string>
+    <string name="pref_automation_headless_delete_warning">A deleted eSIM is gone for good, and most activation codes work only once. A wrong macro could delete eSIMs you still need.\n\nThe active eSIM is never deleted.</string>
+    <string name="pref_automation_headless_delete_allow">Allow</string>
+    <string name="pref_automation_replace_confirm">Ask before deleting a replaced eSIM</string>
+    <string name="pref_automation_replace_confirm_desc">While this is off, \"Replace active eSIM\" deletes the old eSIM by itself once the new one has a signal.</string>
+    <string name="pref_automation_allowed_packages">Apps that may read</string>
+    <string name="pref_automation_allowed_packages_message">Package names, separated by spaces. These apps can see your phone numbers and ICCIDs. Apps are added when you save our action in them.</string>
+    <string name="pref_automation_allowed_packages_none">None</string>
+    <string name="pref_automation_token">Token for intents</string>
+    <string name="pref_automation_token_desc">Only needed for macros which send intents by hand.</string>
+    <string name="pref_automation_token_message">Whoever has the token can control your eSIMs. Resetting it stops every existing macro until you save its action again.</string>
+    <string name="pref_automation_token_copy">Copy</string>
+    <string name="pref_automation_token_reset">Reset</string>
+
+    <string name="tile_label">Active eSIM</string>
+    <string name="quick_switch_title">Switch eSIM</string>
+    <string name="quick_switch_empty">No eSIMs known yet. Open the app once.</string>
+    <string name="quick_switch_started">Switching eSIM, signal will drop for a moment</string>
+    <string name="notification_active_profile_channel">Active eSIM</string>
+    <string name="notification_active_profile_title">Active eSIM: %s</string>
+    <string name="replace_message">The new eSIM is downloaded, switched to and checked for a signal. Only then the old eSIM is deleted. This can take a few minutes.\n\nLeave the code empty to get one from your server.</string>
+    <string name="replace_start">Replace</string>
+    <string name="replace_code_required">Enter a code, or set up your server in Settings</string>
+    <string name="replace_started">Replacing your eSIM. The signal will be gone for a moment.</string>
+    <string name="replace_no_service">The new eSIM did not get a signal, so the old eSIM was not deleted.</string>
+    <string name="automation_notification_channel">Automation</string>
+    <string name="automation_running">Working on your eSIM</string>
+    <string name="automation_done">Done</string>
+    <string name="automation_failed">Failed: %s</string>
+
+    <string name="delete_confirm_title">Delete %s?</string>
+    <string name="delete_confirm_message">Provider: %1$s\nNumber: %2$s\nICCID: %3$s\n\nThis can\'t be undone, and most activation codes work only once.</string>
+    <string name="delete_confirm_refused_title">Can\'t delete this eSIM</string>
+    <string name="delete_confirm_not_found">It is not on the card.</string>
+    <string name="delete_confirm_active">It is active, or the only one on the card. Switch to another eSIM first.</string>
+
+    <string name="plugin_label_action">eSIM action</string>
+    <string name="plugin_label_condition">eSIM condition</string>
+    <string name="plugin_label_event">eSIM event</string>
+    <string name="plugin_save">Save</string>
+    <string name="plugin_kind_action">Action</string>
+    <string name="plugin_kind_condition">Condition</string>
+    <string name="plugin_kind_event">Event</string>
+    <string name="plugin_target">eSIM</string>
+    <string name="plugin_target_helper">Pick from the list, or type the name of an eSIM</string>
+    <string name="plugin_target_active">The active eSIM</string>
+    <string name="plugin_target_inactive">The inactive eSIM (if there are two)</string>
+    <string name="plugin_target_newest">The one downloaded last</string>
+    <string name="plugin_target_profile">#%1$d %2$s (…%3$s)</string>
+    <string name="plugin_target_position">Whatever is at position %d</string>
+    <string name="plugin_target_next">The next one on the card</string>
+    <string name="plugin_target_prev">The previous one on the card</string>
+    <string name="plugin_value">Value</string>
+    <string name="plugin_selector">What to ask the server for (optional)</string>
+    <string name="plugin_variables_hint">Variables of the macro app can be used in these fields.</string>
+    <string name="plugin_field_required">Fill this in correctly</string>
+    <string name="plugin_consent">Saving lets %s read your phone numbers and ICCIDs, and control your eSIMs while automation is allowed.</string>
+
+    <string name="action_switch">Switch eSIM</string>
+    <string name="action_switch_help">An eSIM picked from the list stays that eSIM, even if its position changes. A name you type means whichever eSIM has that name.</string>
+    <string name="action_replace">Replace active eSIM</string>
+    <string name="action_replace_help">Downloads a new eSIM, switches to it and waits for a signal. Only then the old eSIM is deleted; if anything fails, it stays. Without a code, the new eSIM comes from your server.</string>
+    <string name="action_add_from_server">Add eSIM from server</string>
+    <string name="action_add_from_server_help">Leave empty to take whatever is pending, or enter an order ID or product your server knows. Number and order ID are saved by themselves.</string>
+    <string name="action_add_from_code">Add eSIM with activation code</string>
+    <string name="action_add_from_code_help">The new eSIM is downloaded, but not switched to.</string>
+    <string name="action_delete">Delete eSIM</string>
+    <string name="action_delete_help">You will be asked to confirm on the screen, unless \"Delete without asking\" is on. The active eSIM is never deleted.</string>
+    <string name="action_set_metadata">Save number and notes</string>
+    <string name="action_set_metadata_help">Empty fields are left as they are.</string>
+    <string name="action_rename">Rename eSIM</string>
+    <string name="action_rename_help">Changes the name stored on the card.</string>
+    <string name="action_refresh">Read the card again</string>
+    <string name="action_refresh_help">Updates all variables with what is on the card right now.</string>
+
+    <string name="condition_active_is">Active eSIM is…</string>
+    <string name="condition_active_is_help">True while the chosen eSIM is the active one.</string>
+    <string name="condition_exists">eSIM is on the card</string>
+    <string name="condition_exists_help">True if the chosen eSIM is on the card, active or not.</string>
+    <string name="condition_provider_is">Active provider is…</string>
+    <string name="condition_provider_is_help">Provider name exactly as shown in the app, upper or lower case does not matter.</string>
+    <string name="condition_free_at_least">Room for at least…</string>
+    <string name="condition_free_at_least_help">How many more eSIMs should fit. This is an estimate, because eSIMs differ in size.</string>
+    <string name="condition_card_full">Card is full</string>
+    <string name="condition_card_full_help">True if another eSIM will probably not fit.</string>
+    <string name="condition_has_service">Active eSIM has signal</string>
+    <string name="condition_has_service_help">True while the active eSIM is connected to a network.</string>
+    <string name="condition_automation_on">Automation is allowed</string>
+    <string name="condition_automation_on_help">True while automation is allowed in this app.</string>
+
+    <string name="event_switched">eSIM switched</string>
+    <string name="event_switched_help">After another eSIM became active, no matter who asked for it.</string>
+    <string name="event_downloaded">eSIM added</string>
+    <string name="event_downloaded_help">After a new eSIM was stored on the card.</string>
+    <string name="event_deleted">eSIM deleted</string>
+    <string name="event_deleted_help">After an eSIM was removed from the card.</string>
+    <string name="event_service_lost">Signal lost</string>
+    <string name="event_service_lost_help">When the active eSIM has had no network for about 20 seconds. Airplane mode does not count.</string>
+    <string name="event_service_restored">Signal is back</string>
+    <string name="event_service_restored_help">When the active eSIM is connected again after the signal was lost.</string>
+    <string name="event_server_result">Server request finished</string>
+    <string name="event_server_result_help">After a macro asked the server for an eSIM. event_result is ok or failed, last_error tells why.</string>
+    <string name="event_card_error">Card can\'t be read</string>
+    <string name="event_card_error_help">When a macro could not reach the eSIM chip.</string>
+
+    <!-- Macros read this text: number, provider, ICCID. Not translated on purpose. -->
+    <string name="notification_active_profile_text" translatable="false">%1$s · %2$s · ICCID %3$s</string>
+</resources>

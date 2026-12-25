@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="no_euicc">Tidak ada kartu eSIM yang bisa diakses di HP ini. Pasang kartu yang kompatibel atau pembaca kartu USB.</string>
+    <string name="no_profile">Belum ada eSIM di kartu ini.</string>
+
+    <string name="notification_help">Bantuan</string>
+
+    <string name="profile_reload_slots">Muat ulang slot</string>
+    <string name="profile_no_enabled_profile">Tidak diketahui</string>
+
+    <string name="channel_name_format">Slot logis %d</string>
+    <string name="channel_name_format_se">Slot logis %1$d, SE %2$d</string>
+    <string name="channel_name_format_usb">Pembaca USB</string>
+    <string name="channel_name_format_usb_se">Pembaca USB, SE %d</string>
+
+    <!-- Profile -->
+    <string name="profile_state_enabled">Aktif</string>
+    <string name="profile_state_disabled">Tidak aktif</string>
+    <string name="profile_provider">Provider:</string>
+    <string name="profile_class">Kelas:</string>
+    <string name="profile_class_testing">Pengujian</string>
+    <string name="profile_class_provisioning">Penyiapan</string>
+    <string name="profile_class_operational">Operasional</string>
+
+    <string name="profile_enable">Aktifkan</string>
+    <string name="profile_disable">Nonaktifkan</string>
+    <string name="profile_delete">Hapus</string>
+    <string name="profile_rename">Ubah nama</string>
+
+    <string name="profile_switch_timeout">Chip eSIM terlalu lama berganti profil. Bisa jadi ini masalah firmware modem HP. Coba nyalakan lalu matikan mode pesawat, buka ulang aplikasi, atau restart HP.</string>
+    <string name="profile_switch_did_not_refresh">eSIM sudah berganti, tapi modem HP menolak memuat ulang. Nyalakan lalu matikan mode pesawat, atau restart HP, supaya eSIM baru bisa dipakai.</string>
+
+    <string name="toast_profile_enable_failed">Tidak bisa berganti ke eSIM itu.</string>
+    <string name="toast_profile_enable_cross_class">Nonaktifkan dulu profil yang aktif untuk bisa berganti ke profil ini.</string>
+    <string name="toast_profile_delete_confirm_text_mismatched">Nama tidak cocok</string>
+    <string name="toast_euicc_memory_reset_confirm_text_mismatched">Teks konfirmasi tidak cocok</string>
+    <string name="toast_euicc_memory_reset_finished">Chip sudah dikosongkan</string>
+    <string name="toast_iccid_copied">ICCID disalin</string>
+    <string name="toast_sn_copied">Nomor seri disalin</string>
+    <string name="toast_eid_copied">EID disalin</string>
+    <string name="toast_atr_copied">ATR disalin</string>
+
+    <string name="usb_permission">Izinkan akses USB</string>
+    <string name="usb_permission_needed">Perlu izin untuk mengakses pembaca kartu USB.</string>
+    <string name="usb_failed">Tidak bisa terhubung ke eSIM lewat pembaca kartu USB.</string>
+
+    <string name="task_notification">Proses yang berjalan</string>
+    <string name="task_profile_download">Mengunduh eSIM</string>
+    <string name="task_profile_download_failure">Gagal mengunduh eSIM</string>
+    <string name="task_profile_rename">Mengubah nama eSIM</string>
+    <string name="task_profile_rename_failure">Gagal mengubah nama eSIM</string>
+    <string name="task_profile_delete">Menghapus eSIM</string>
+    <string name="task_profile_delete_failure">Gagal menghapus eSIM</string>
+    <string name="task_profile_switch">Mengganti eSIM</string>
+    <string name="task_profile_switch_failure">Gagal mengganti eSIM</string>
+    <string name="task_euicc_memory_reset">Mengosongkan chip eSIM</string>
+    <string name="task_euicc_memory_reset_failure">Gagal mengosongkan chip eSIM</string>
+
+    <string name="profile_download">Tambah eSIM</string>
+    <string name="profile_download_server">Server (RSP / SM-DP+)</string>
+    <string name="profile_download_code">Kode aktivasi</string>
+    <string name="profile_download_confirmation_code">Kode konfirmasi (opsional)</string>
+    <string name="profile_download_confirmation_code_required">Kode konfirmasi (wajib)</string>
+    <string name="profile_download_imei">IMEI (opsional)</string>
+
+    <string name="profile_download_no_lpa_string">Tidak ada kode LPA di papan klip</string>
+    <string name="profile_download_incorrect_lpa_string">Tidak bisa dibaca</string>
+    <string name="profile_download_incorrect_lpa_string_message">Isi kode QR atau papan klip bukan kode LPA.</string>
+
+    <string name="download_wizard">Tambah eSIM</string>
+    <string name="download_wizard_back">Kembali</string>
+    <string name="download_wizard_next">Lanjut</string>
+    <string name="download_wizard_low_power">PERINGATAN: baterai lemah</string>
+    <string name="download_wizard_low_power_content">Unduhan bisa terputus kalau HP tiba-tiba mati.\n\nTekan \"Lanjut\" kalau kamu paham risikonya dan tetap ingin mengunduh.</string>
+    <string name="download_wizard_slot_removed">Kartu yang dipilih sudah dilepas</string>
+    <string name="download_wizard_slot_select">Pilih kartu eSIM tujuan unduhan:</string>
+    <string name="download_wizard_slot_type">Jenis:</string>
+    <string name="download_wizard_slot_type_removable">Bisa dilepas</string>
+    <string name="download_wizard_slot_type_internal">Internal</string>
+    <string name="download_wizard_slot_type_internal_port">Internal, port %d</string>
+    <string name="download_wizard_slot_active_profile">Profil aktif:</string>
+    <string name="download_wizard_slot_free_space">Ruang kosong:</string>
+    <string name="download_wizard_method_select">Dari mana kode eSIM-nya?</string>
+    <string name="download_wizard_method_qr_code">Pindai kode QR dengan kamera</string>
+    <string name="download_wizard_method_gallery">Ambil kode QR dari galeri</string>
+    <string name="download_wizard_method_clipboard">Tempel dari papan klip</string>
+    <string name="download_wizard_method_manual">Ketik sendiri</string>
+    <string name="download_wizard_details">Isi atau periksa detail eSIM:</string>
+    <string name="download_wizard_progress">Mengunduh eSIM…</string>
+    <string name="download_wizard_progress_step_preparing">Menyiapkan</string>
+    <string name="download_wizard_progress_step_connecting">Menghubungi server</string>
+    <string name="download_wizard_progress_step_authenticating">Server memeriksa perangkatmu</string>
+    <string name="download_wizard_progress_step_downloading">Mengunduh eSIM</string>
+    <string name="download_wizard_progress_step_finalizing">Menyimpan eSIM ke kartu</string>
+    <string name="download_wizard_diagnostics">Diagnosis kesalahan</string>
+    <string name="download_wizard_diagnostics_error_code">Kode kesalahan: %s</string>
+    <string name="download_wizard_diagnostics_last_http_status">Status HTTP terakhir (dari server): %d</string>
+    <string name="download_wizard_diagnostics_last_http_response">Respons HTTP terakhir (dari server):</string>
+    <string name="download_wizard_diagnostics_last_http_exception">Kesalahan HTTP terakhir:</string>
+    <string name="download_wizard_diagnostics_last_apdu_response">Respons APDU terakhir (dari SIM): %s</string>
+    <string name="download_wizard_diagnostics_last_apdu_response_success">Respons APDU terakhir (dari SIM) berhasil</string>
+    <string name="download_wizard_diagnostics_last_apdu_response_fail">Respons APDU terakhir (dari SIM) gagal</string>
+    <string name="download_wizard_diagnostics_last_apdu_exception">Kesalahan APDU terakhir:</string>
+    <string name="download_wizard_diagnostics_save">Simpan</string>
+    <string name="download_wizard_diagnostics_file_template">Diagnosis %s</string>
+    <string name="download_wizard_error_iccid_already">eSIM ini sudah ada di kartu.</string>
+    <string name="download_wizard_error_insufficient_memory">Ruang di chip eSIM tidak cukup untuk eSIM ini.</string>
+    <string name="download_wizard_error_unsupported_profile">eSIM ini tidak didukung chip eSIM-mu.</string>
+    <string name="download_wizard_error_card_internal_error">Terjadi kesalahan di chip eSIM.</string>
+    <string name="download_wizard_error_eid_not_supported">EID perangkat atau chip eSIM-mu tidak didukung operator.</string>
+    <string name="download_wizard_error_eid_mismatch">eSIM ini sudah diunduh di perangkat lain.</string>
+    <string name="download_wizard_error_profile_unreleased">eSIM ini sudah dicabut.</string>
+    <string name="download_wizard_error_profile_unavailable">eSIM ini sudah tidak tersedia.</string>
+    <string name="download_wizard_error_matching_id_refused">Kode aktivasi tidak valid.</string>
+    <string name="download_wizard_error_profile_retries_exceeded">Batas percobaan unduh untuk eSIM ini sudah habis.</string>
+    <string name="download_wizard_error_confirmation_code_missing">eSIM ini perlu kode konfirmasi.</string>
+    <string name="download_wizard_error_confirmation_code_refused">Kode konfirmasi salah.</string>
+    <string name="download_wizard_error_profile_expired">eSIM ini sudah kedaluwarsa.</string>
+    <string name="download_wizard_error_confirmation_code_retries_exceeded">Batas percobaan kode konfirmasi sudah habis.</string>
+    <string name="download_wizard_error_unknown_hostname">Alamat SM-DP+ tidak dikenal</string>
+    <string name="download_wizard_error_network_unreachable">Tidak ada koneksi jaringan</string>
+    <string name="download_wizard_error_tls_certificate">Sertifikat TLS bermasalah, eSIM ini tidak didukung</string>
+    <string name="download_wizard_error_suggest_profile_installed">Kamu mencoba memasang ulang eSIM yang sudah diunduh</string>
+    <string name="download_wizard_error_suggest_insufficient_memory">Hapus eSIM yang tidak terpakai, lalu coba lagi</string>
+    <string name="download_wizard_error_suggest_contact_carrier">Hubungi operatormu untuk bantuan.</string>
+    <string name="download_wizard_error_suggest_contact_reissue">Minta operatormu menerbitkan ulang eSIM ini.</string>
+    <string name="download_wizard_error_suggest_network_unreachable">Coba lagi dengan jaringan lain, misalnya pindah dari data ke Wi-Fi.</string>
+
+    <string name="deep_link_confirmation">Konfirmasi tautan eSIM</string>
+    <string name="deep_link_confirmation_dialog_title">Pasang eSIM</string>
+    <string name="deep_link_confirmation_dialog_description">Beberapa info perangkat yang diperlukan akan dikirim ke operatormu.</string>
+    <string name="deep_link_confirmation_cancel_button">Batal</string>
+    <string name="deep_link_confirmation_setup_button">Pasang</string>
+    <string name="deep_link_confirmation_unable_to_read_url">Tautan pemasangan eSIM bermasalah. Hubungi operatormu.</string>
+
+    <string name="logs_saved_message">Log sudah disimpan. Bagikan log lewat aplikasi lain?</string>
+
+    <string name="profile_rename_new_name">Nama baru</string>
+    <string name="profile_rename_encoding_error">Nama berisi karakter yang tidak didukung</string>
+    <string name="profile_rename_too_long">Nama terlalu panjang (maksimal 64 karakter)</string>
+    <string name="profile_rename_failure">Gagal mengubah nama. Coba lagi.</string>
+
+    <string name="profile_delete_confirm">%s akan dihapus dari kartu dan tidak bisa dikembalikan.\n\nUntuk mendapatkannya lagi, kamu mungkin harus menghubungi operator atau datang ke gerainya.</string>
+    <string name="profile_delete_confirm_input">Ketik \"%s\" untuk menghapus</string>
+
+    <string name="profile_notifications">Notifikasi</string>
+    <string name="profile_notifications_detailed_format">Notifikasi (%s)</string>
+    <string name="profile_notifications_show">Kelola notifikasi</string>
+    <string name="profile_notifications_help">eSIM bisa mengirim notifikasi ke operator saat diunduh, dihapus, diaktifkan, atau dinonaktifkan. Antrean notifikasi itu ada di sini.\n\nDi Setelan, kamu bisa memilih jenis notifikasi yang dikirim otomatis. Notifikasi yang sudah terkirim tidak langsung hilang dari daftar, kecuali antreannya penuh.\n\nDi sini kamu juga bisa mengirim atau menghapus notifikasi satu per satu.</string>
+    <string name="profile_notification_operation_download">Diunduh</string>
+    <string name="profile_notification_operation_delete">Dihapus</string>
+    <string name="profile_notification_operation_enable">Diaktifkan</string>
+    <string name="profile_notification_operation_disable">Dinonaktifkan</string>
+    <string name="profile_notification_process">Kirim</string>
+    <string name="profile_notification_delete">Hapus</string>
+
+    <string name="euicc_info">Info chip eSIM</string>
+    <string name="euicc_info_activity_title">Info chip eSIM (%s)</string>
+    <string name="euicc_info_access_mode">Mode akses</string>
+    <string name="euicc_info_removable">Bisa dilepas</string>
+    <string name="euicc_info_sku">Nama produk</string>
+    <string name="euicc_info_sn">Nomor seri produk</string>
+    <string name="euicc_info_fw_ver">Versi firmware produk</string>
+    <string name="euicc_info_sgp22_version">Versi SGP.22</string>
+    <string name="euicc_info_sas_accreditation_number">Nomor akreditasi SAS</string>
+    <string name="euicc_info_free_nvram">NVRAM kosong (tempat menyimpan eSIM)</string>
+    <string name="euicc_info_free_nvram_hint">(hanya perkiraan)</string>
+    <string name="euicc_info_ci_type">Penerbit sertifikat (CI)</string>
+    <string name="euicc_info_ci_gsma_live">CI GSMA Live</string>
+    <string name="euicc_info_ci_gsma_test">CI GSMA Test</string>
+    <string name="euicc_info_ci_unknown">CI eSIM tidak dikenal</string>
+
+    <string name="euicc_memory_reset">Kosongkan chip eSIM</string>
+    <string name="euicc_memory_reset_title">Kosongkan chip eSIM</string>
+    <string name="euicc_memory_reset_message">Semua eSIM di chip ini akan dihapus dan tidak bisa dikembalikan.\n\nEID: %1$s\n\n%2$s</string>
+    <string name="euicc_memory_reset_hint_text">Ketik \"%s\" untuk melanjutkan</string>
+    <string name="euicc_memory_reset_confirm_text">SAYA SETUJU MENGOSONGKAN CHIP DENGAN EID BERAKHIRAN %s DAN PAHAM INI TIDAK BISA DIBATALKAN</string>
+    <string name="euicc_memory_reset_invoke_button">Kosongkan</string>
+
+    <!-- eSIM Info -->
+    <string name="euicc_info_yes">Ya</string>
+    <string name="euicc_info_no">Tidak</string>
+    <string name="euicc_info_unknown">Tidak diketahui</string>
+    <string name="euicc_info_unavailable">Info tidak tersedia</string>
+
+    <string name="logs_save">Simpan</string>
+    <string name="logs_filename_template">Log %s</string>
+
+    <string name="developer_options_steps">%d ketukan lagi untuk membuka opsi pengembang.</string>
+    <string name="developer_options_enabled">Opsi pengembang terbuka.</string>
+
+    <string name="isdr_aid_list">Daftar AID ISD-R</string>
+    <string name="isdr_aid_list_saved">Daftar AID ISD-R tersimpan.</string>
+    <string name="isdr_aid_list_restore_defaults">Kembalikan ke awal</string>
+
+    <string name="pref_settings">Setelan</string>
+    <string name="pref_notifications">Notifikasi ke operator</string>
+    <string name="pref_notifications_desc">Setiap perubahan eSIM bisa dikabarkan ke operator. Pilih mana yang dikirim otomatis.</string>
+    <string name="pref_notifications_download">Unduhan</string>
+    <string name="pref_notifications_download_desc">Kirim notifikasi saat eSIM <i>diunduh</i></string>
+    <string name="pref_notifications_delete">Penghapusan</string>
+    <string name="pref_notifications_delete_desc">Kirim notifikasi saat eSIM <i>dihapus</i></string>
+    <string name="pref_notifications_switch">Pergantian</string>
+    <string name="pref_notifications_switch_desc">Kirim notifikasi saat eSIM <i>berganti</i>\nJenis ini tidak selalu terkirim.</string>
+    <string name="pref_advanced">Lanjutan</string>
+    <string name="pref_advanced_disable_safeguard_removable_esim">Izinkan menonaktifkan / menghapus profil aktif</string>
+    <string name="pref_advanced_disable_safeguard_removable_esim_desc">Biasanya aplikasi ini mencegah kamu menonaktifkan profil aktif di kartu eSIM lepasan, karena <i>kadang</i> kartunya jadi tidak bisa diakses lagi.\nNyalakan untuk <i>melepas</i> pengaman ini.</string>
+    <string name="pref_advanced_verbose_logging">Log lengkap</string>
+    <string name="pref_advanced_verbose_logging_desc">Log lengkap bisa berisi data sensitif. Kalau dinyalakan, bagikan log hanya ke orang yang kamu percaya.</string>
+    <string name="pref_advanced_force_tpdu_mode">Paksa mode TPDU untuk pembaca USB</string>
+    <string name="pref_advanced_force_tpdu_mode_desc">Memaksa mode TPDU untuk semua pembaca USB CCID. Nyalakan hanya kalau pembacamu cuma bekerja dengan TPDU.</string>
+    <string name="pref_advanced_language">Bahasa</string>
+    <string name="pref_advanced_language_desc">Pilih bahasa aplikasi</string>
+    <string name="pref_advanced_logs">Log</string>
+    <string name="pref_advanced_logs_desc">Lihat log terbaru aplikasi</string>
+    <string name="pref_advanced_http_proxy">Proxy HTTP</string>
+    <string name="pref_advanced_http_proxy_desc">Proxy HTTP untuk koneksi keluar</string>
+    <string name="pref_advanced_http_proxy_dialog_message">Isi dengan format \"http://&lt;host&gt;:&lt;port&gt;\". Kosongkan untuk MEMATIKAN.</string>
+    <string name="pref_developer">Opsi pengembang</string>
+    <string name="pref_developer_refresh_after_switch">Kirim perintah muat ulang ke modem</string>
+    <string name="pref_developer_refresh_after_switch_desc">Kirim perintah muat ulang ke modem setelah eSIM berganti. Coba matikan kalau aplikasi sering berhenti.</string>
+    <string name="pref_developer_unfiltered_profile_list">Tampilkan semua jenis profil</string>
+    <string name="pref_developer_unfiltered_profile_list_desc">Sertakan profil yang bukan untuk pemakaian biasa</string>
+    <string name="pref_developer_ignore_tls_certificate">Abaikan sertifikat TLS SM-DP+</string>
+    <string name="pref_developer_ignore_tls_certificate_desc">Terima sertifikat TLS apa pun dari server RSP</string>
+    <string name="pref_developer_es10x_mss_desc">MSS ES10x global</string>
+    <string-array name="pref_developer_es10x_entry_keys">
+        <item>Paling cepat</item>
+        <item>Paling kompatibel</item>
+    </string-array>
+    <string name="pref_developer_isdr_aid_list">Ubah daftar AID ISD-R</string>
+    <string name="pref_developer_isdr_aid_list_desc">Sebagian merek eSIM lepasan memakai AID ISD-R yang tidak standar, sehingga tidak bisa diakses aplikasi lain. AID di daftar ini akan dicoba, tapi belum tentu berhasil.</string>
+    <string name="pref_info">Info</string>
+    <string name="pref_info_app_version">Versi aplikasi</string>
+    <string name="pref_info_website">Situs resmi</string>
+    <string name="pref_info_source_code">Kode sumber</string>
+</resources>

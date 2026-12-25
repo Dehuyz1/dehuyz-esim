@@ -1,0 +1,6 @@
+id={PKG_NAME}
+name=Dehuyz eSIM
+description=({BUILD_TYPE} build) Dehuyz eSIM, a modified OpenEUICC (GPLv3).
+version={VERSION_NAME}
+versionCode={VERSION_CODE}
+author={APP_NAME} authors

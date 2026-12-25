@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NO ONE SHALL REMOVE THE `package` ATTRIBUTE -->
+<!-- IT IS IMPORTANT FOR AOSP BUILDS -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="im.angry.openeuicc.common"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+    <uses-permission android:name="android.permission.HIDE_OVERLAY_WINDOWS" />
+
+    <queries>
+        <!-- To show the names of macro apps and to be able to talk to them -->
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+        </intent>
+    </queries>
+
+    <application
+        android:enableOnBackInvokedCallback="true"
+        android:networkSecurityConfig="@xml/network_security_config"
+        tools:targetApi="tiramisu">
+        <activity
+            android:name="im.angry.openeuicc.ui.SettingsActivity"
+            android:label="@string/pref_settings" />
+
+        <activity
+            android:name="im.angry.openeuicc.ui.ProfileDetailActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name="im.angry.openeuicc.ui.NotificationsActivity"
+            android:label="@string/profile_notifications" />
+
+        <activity
+            android:name="im.angry.openeuicc.ui.EuiccInfoActivity"
+            android:label="@string/euicc_info" />
+
+        <activity
+            android:name="im.angry.openeuicc.ui.LogsActivity"
+            android:label="@string/pref_advanced_logs" />
+
+        <activity
+            android:name="im.angry.openeuicc.ui.IsdrAidListActivity"
+            android:label="@string/isdr_aid_list" />
+
+        <activity
+            android:name="im.angry.openeuicc.ui.wizard.DownloadWizardActivity"
+            android:exported="true"
+            android:label="@string/download_wizard" />
+
+        <activity
+            android:name="im.angry.openeuicc.ui.wizard.DeepLinkConfirmationActivity"
+            android:clearTaskOnLaunch="true"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:finishOnTaskLaunch="true"
+            android:label="@string/deep_link_confirmation"
+            android:launchMode="singleInstance"
+            android:theme="@style/Theme.App.DeepLinkTransparent">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+
+                <!-- Accepts URIs that begin with "lpa:" -->
+                <!-- for example: "LPA:1$..." -->
+                <!-- refs: https://www.iana.org/assignments/uri-schemes/prov/lpa -->
+                <data android:scheme="lpa" />
+                <data
+                    android:scheme="LPA"
+                    tools:ignore="AppLinkUrlError" />
+                <data android:sspPrefix="1$" />
+            </intent-filter>
+        </activity>
+
+        <activity-alias
+            android:name="im.angry.openeuicc.ui.DirectProfileDownloadActivity"
+            android:exported="true"
+            android:targetActivity="im.angry.openeuicc.ui.wizard.DownloadWizardActivity" />
+
+        <activity
+            android:name="com.journeyapps.barcodescanner.CaptureActivity"
+            android:screenOrientation="fullSensor"
+            tools:ignore="DiscouragedApi"
+            tools:replace="screenOrientation" />
+
+        <service
+            android:name="im.angry.openeuicc.service.EuiccChannelManagerService"
+            android:exported="false"
+            android:foregroundServiceType="shortService" />
+
+        <!-- Automation. The exported parts check for themselves who may use them. -->
+        <service
+            android:name="im.angry.openeuicc.automation.AutomationService"
+            android:exported="false"
+            android:foregroundServiceType="dataSync" />
+
+        <receiver
+            android:name="im.angry.openeuicc.automation.AutomationReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.twofortyfouram.locale.intent.action.FIRE_SETTING" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="${applicationId}.GET_ACTIVE_PROFILE" />
+                <action android:name="${applicationId}.action.SWITCH" />
+                <action android:name="${applicationId}.action.ADD_FROM_SERVER" />
+                <action android:name="${applicationId}.action.ADD_FROM_CODE" />
+                <action android:name="${applicationId}.action.DELETE" />
+                <action android:name="${applicationId}.action.REPLACE" />
+                <action android:name="${applicationId}.action.SET_METADATA" />
+                <action android:name="${applicationId}.action.RENAME" />
+                <action android:name="${applicationId}.action.REFRESH" />
+            </intent-filter>
+        </receiver>
+
+        <receiver
+            android:name="im.angry.openeuicc.automation.QueryReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.twofortyfouram.locale.intent.action.QUERY_CONDITION" />
+            </intent-filter>
+        </receiver>
+
+        <receiver
+            android:name="im.angry.openeuicc.automation.ServiceStateReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.SERVICE_STATE" />
+            </intent-filter>
+        </receiver>
+
+        <activity
+            android:name="im.angry.openeuicc.automation.ActionEditActivity"
+            android:exported="true"
+            android:icon="@drawable/ic_sim"
+            android:label="@string/plugin_label_action"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="com.twofortyfouram.locale.intent.action.EDIT_SETTING" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name="im.angry.openeuicc.automation.ConditionEditActivity"
+            android:exported="true"
+            android:icon="@drawable/ic_sim"
+            android:label="@string/plugin_label_condition"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="com.twofortyfouram.locale.intent.action.EDIT_CONDITION" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name="im.angry.openeuicc.automation.EventEditActivity"
+            android:exported="true"
+            android:icon="@drawable/ic_sim"
+            android:label="@string/plugin_label_event"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="net.dinglisch.android.tasker.ACTION_EDIT_EVENT" />
+            </intent-filter>
+        </activity>
+
+        <provider
+            android:name="im.angry.openeuicc.automation.ProfileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="true"
+            tools:ignore="ExportedContentProvider" />
+
+        <service
+            android:name="im.angry.openeuicc.automation.ProfileTileService"
+            android:exported="true"
+            android:icon="@drawable/ic_sim"
+            android:label="@string/tile_label"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+        </service>
+
+        <activity
+            android:name="im.angry.openeuicc.automation.QuickSwitchActivity"
+            android:excludeFromRecents="true"
+            android:exported="false"
+            android:taskAffinity=""
+            android:theme="@style/Theme.OpenEUICC.DialogHost" />
+
+        <activity
+            android:name="im.angry.openeuicc.automation.DeleteConfirmActivity"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:taskAffinity=""
+            android:theme="@style/Theme.OpenEUICC.DialogHost">
+            <intent-filter>
+                <action android:name="${applicationId}.action.CONFIRM_DELETE" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
